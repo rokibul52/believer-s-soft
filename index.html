@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Believer's Soft | Custom Software, Web & Mobile App Development</title>
+  <meta name="description" content="Believer's Soft is a premium software and IT company specializing in custom software development, high-performance web applications, and cutting-edge mobile apps.">
+  <meta name="keywords" content="software company, custom software, web development, app development, IT services, Believer's Soft, tech agency">
+  <meta name="author" content="Believer's Soft">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Believer's Soft | Custom Software, Web & Mobile App Development">
+  <meta property="og:description" content="We convert your visionary ideas into powerful software solutions. Specialized in custom software, web, and mobile app development.">
+  
+  <!-- Google Fonts (Outfit & Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS v4 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+  <!-- Custom CSS for animations and glassmorphism -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#030712] text-slate-100 font-sans antialiased min-h-screen relative bg-grid-pattern">
+
+  <!-- Background Decorative Glowing Blobs -->
+  <div class="glow-blob bg-indigo-600 w-[500px] h-[500px] -top-40 -left-40"></div>
+  <div class="glow-blob bg-violet-600 w-[600px] h-[600px] top-1/3 -right-60"></div>
+  <div class="glow-blob bg-cyan-600 w-[400px] h-[400px] bottom-10 left-10"></div>
+
+  <!-- ==================== HEADER / NAVIGATION ==================== -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center space-x-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center shadow-lg shadow-indigo-500/20 group-hover:scale-105 transition-transform duration-300">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+          </svg>
+        </div>
+        <span class="text-2xl font-bold font-display tracking-tight bg-gradient-to-r from-white via-slate-100 to-indigo-200 bg-clip-text text-transparent">
+          Believer's <span class="text-indigo-500">Soft</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="#" class="nav-link-item text-sm font-medium text-indigo-400 nav-link transition-colors duration-300">Home</a>
+        <a href="#services" class="nav-link-item text-sm font-medium text-gray-300 hover:text-white nav-link transition-colors duration-300">Services</a>
+        <a href="#order" class="nav-link-item text-sm font-medium text-gray-300 hover:text-white nav-link transition-colors duration-300">Order Now</a>
+        <a href="#contact" class="nav-link-item text-sm font-medium text-gray-300 hover:text-white nav-link transition-colors duration-300">Contact</a>
+      </nav>
+
+      <!-- Desktop CTA Button -->
+      <div class="hidden md:flex items-center">
+        <a href="#order" class="relative inline-flex items-center justify-center p-0.5 mb-2 me-2 overflow-hidden text-sm font-medium text-white rounded-lg group bg-gradient-to-br from-purple-600 to-blue-500 group-hover:from-purple-600 group-hover:to-blue-500 hover:text-white focus:ring-4 focus:outline-none focus:ring-blue-800 transition-all duration-300">
+          <span class="relative px-5 py-2.5 transition-all ease-in duration-75 bg-slate-950 rounded-md group-hover:bg-opacity-0">
+            Order Now
+          </span>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <div class="md:hidden flex items-center">
+        <button id="mobile-menu-btn" class="text-gray-400 hover:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500 p-2 rounded-lg" aria-label="Toggle Menu">
+          <svg id="mobile-menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-950/95 backdrop-blur-lg border-b border-slate-900 px-4 pt-2 pb-6 space-y-3">
+      <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-indigo-400 bg-slate-900/50">Home</a>
+      <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-slate-900/30">Services</a>
+      <a href="#order" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-slate-900/30">Order Now</a>
+      <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-slate-900/30">Contact</a>
+      <div class="pt-4 px-3">
+        <a href="#order" class="w-full flex items-center justify-center px-4 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-indigo-600 hover:bg-indigo-700 shadow-lg shadow-indigo-500/20">
+          Order Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative pt-32 pb-24 md:pt-44 md:pb-36 flex items-center overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- Hero Text -->
+        <div class="lg:col-span-7 text-left space-y-6">
+          <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-indigo-950/60 border border-indigo-800/50 text-indigo-300 text-xs font-semibold uppercase tracking-wider">
+            <span class="flex h-2 w-2 rounded-full bg-indigo-400 animate-pulse"></span>
+            <span>Empowering Digital Innovation</span>
+          </div>
+          
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-none">
+            Converting Visionary <br>
+            <span class="text-gradient-rainbow">Ideas Into Powerful</span> <br>
+            Software Solutions.
+          </h1>
+          
+          <p class="text-gray-400 text-lg md:text-xl max-w-xl font-light leading-relaxed">
+            At Believer's Soft, we engineer custom software, scalable web applications, and high-performance mobile apps tailored to accelerate your business growth.
+          </p>
+          
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#order" class="inline-flex items-center justify-center px-6 py-3.5 border border-transparent text-base font-medium rounded-lg text-white bg-indigo-600 hover:bg-indigo-700 shadow-lg shadow-indigo-500/25 transition-all duration-300 hover:scale-[1.02]">
+              Start Your Project
+              <svg class="w-5 h-5 ml-2 -mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+            <a href="#services" class="inline-flex items-center justify-center px-6 py-3.5 border border-slate-800 text-base font-medium rounded-lg text-slate-300 bg-slate-900/30 hover:bg-slate-900/80 hover:text-white backdrop-blur-sm transition-all duration-300 hover:scale-[1.02]">
+              Explore Services
+            </a>
+          </div>
+
+          <!-- Quick Stats/Trust -->
+          <div class="grid grid-cols-3 gap-6 pt-8 border-t border-slate-900 max-w-lg">
+            <div>
+              <p class="text-2xl md:text-3xl font-bold text-white">99%</p>
+              <p class="text-xs text-slate-400 uppercase tracking-wider mt-1">Client Success</p>
+            </div>
+            <div>
+              <p class="text-2xl md:text-3xl font-bold text-white">150+</p>
+              <p class="text-xs text-slate-400 uppercase tracking-wider mt-1">Projects Delivered</p>
+            </div>
+            <div>
+              <p class="text-2xl md:text-3xl font-bold text-white">24/7</p>
+              <p class="text-xs text-slate-400 uppercase tracking-wider mt-1">Expert Support</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual (Interactive Glassmorphic Mockup) -->
+        <div class="lg:col-span-5 relative flex justify-center items-center">
+          <div class="relative w-full max-w-[450px] aspect-square rounded-3xl p-1 bg-gradient-to-tr from-indigo-500/20 via-transparent to-violet-500/30 animate-float">
+            <div class="w-full h-full rounded-[22px] bg-slate-950/80 backdrop-blur-xl border border-slate-900 p-6 flex flex-col justify-between shadow-2xl">
+              
+              <!-- Mockup Header -->
+              <div class="flex items-center justify-between pb-4 border-b border-slate-900">
+                <div class="flex items-center space-x-2">
+                  <span class="w-3 h-3 rounded-full bg-red-500/75"></span>
+                  <span class="w-3 h-3 rounded-full bg-yellow-500/75"></span>
+                  <span class="w-3 h-3 rounded-full bg-green-500/75"></span>
+                </div>
+                <div class="text-xs text-slate-500 font-mono bg-slate-900/80 px-3 py-1 rounded-full border border-slate-800">
+                  believerssoft.app
+                </div>
+              </div>
+
+              <!-- Mockup Body (Charts & Code) -->
+              <div class="flex-grow py-6 space-y-5">
+                <!-- Code Snippet -->
+                <div class="bg-slate-900/50 rounded-xl p-4 border border-slate-800/50 font-mono text-[11px] text-indigo-300 space-y-1">
+                  <p><span class="text-pink-400">const</span> project = {</p>
+                  <p class="pl-4">name: <span class="text-emerald-300">"Believer's Soft"</span>,</p>
+                  <p class="pl-4">mission: <span class="text-emerald-300">"Build Premium Software"</span>,</p>
+                  <p class="pl-4">status: <span class="text-yellow-400">"Ready_To_Scale"</span></p>
+                  <p>};</p>
+                  <p class="text-slate-500">// Deploying to cloud...</p>
+                </div>
+                
+                <!-- Performance Card -->
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="bg-indigo-950/30 border border-indigo-900/30 rounded-xl p-3 flex flex-col justify-between">
+                    <span class="text-[10px] uppercase text-indigo-300 tracking-wider font-semibold">Clean Code</span>
+                    <span class="text-lg font-bold text-white mt-1">100%</span>
+                  </div>
+                  <div class="bg-emerald-950/30 border border-emerald-900/30 rounded-xl p-3 flex flex-col justify-between">
+                    <span class="text-[10px] uppercase text-emerald-300 tracking-wider font-semibold">Speed Score</span>
+                    <span class="text-lg font-bold text-white mt-1">A+ (99)</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mockup Footer -->
+              <div class="flex items-center justify-between pt-4 border-t border-slate-900">
+                <span class="text-xs text-slate-400">Developer Cloud</span>
+                <span class="flex items-center text-xs text-emerald-400">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 mr-1.5 animate-pulse"></span>
+                  Connected
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES SECTION ==================== -->
+  <section id="services" class="py-20 md:py-28 relative border-t border-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto mb-16 md:mb-20 space-y-4">
+        <h2 class="text-xs uppercase tracking-widest text-indigo-400 font-semibold">Our Expertise</h2>
+        <p class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white">What We Do Best</p>
+        <p class="text-gray-400 text-lg font-light">
+          We provide end-to-end development services designed to help businesses establish a robust, modern, and scalable digital presence.
+        </p>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Card 1: Custom Software -->
+        <div class="glass-card glass-card-hover rounded-2xl p-8 flex flex-col justify-between group">
+          <div class="space-y-6">
+            <div class="w-14 h-14 rounded-2xl bg-indigo-950 border border-indigo-800/50 flex items-center justify-center text-indigo-400 group-hover:bg-indigo-600 group-hover:text-white transition-all duration-300">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-white">Custom Software</h3>
+            <p class="text-slate-400 font-light leading-relaxed">
+              Tailored software systems built to streamline operations, automate tasks, and solve complex business bottlenecks.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-300 pt-2">
+              <li class="flex items-center">
+                <svg class="w-4 h-4 mr-2 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                Enterprise Solutions
+              </li>
+              <li class="flex items-center">
+                <svg class="w-4 h-4 mr-2 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                API Integrations & Pipelines
+              </li>
+              <li class="flex items-center">
+                <svg class="w-4 h-4 mr-2 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                Cloud-Native Architecture
+              </li>
+            </ul>
+          </div>
+          <div class="pt-8">
+            <a href="#order" class="inline-flex items-center text-sm font-semibold text-indigo-400 group-hover:text-indigo-300">
+              Get Started 
+              <svg class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Web Development -->
+        <div class="glass-card glass-card-hover rounded-2xl p-8 flex flex-col justify-between group">
+          <div class="space-y-6">
+            <div class="w-14 h-14 rounded-2xl bg-indigo-950 border border-indigo-800/50 flex items-center justify-center text-indigo-400 group-hover:bg-indigo-600 group-hover:text-white transition-all duration-300">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-white">Web Development</h3>
+            <p class="text-slate-400 font-light leading-relaxed">
+              Stunning, high-performance, and responsive websites that engage visitors, establish authority, and drive conversions.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-300 pt-2">
+              <li class="flex items-center">
+                <svg class="w-4 h-4 mr-2 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                NextJS & React Applications
+              </li>
+              <li class="flex items-center">
+                <svg class="w-4 h-4 mr-2 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                E-Commerce Platforms
+              </li>
+              <li class="flex items-center">
+                <svg class="w-4 h-4 mr-2 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                SEO-Optimized Speed
+              </li>
+            </ul>
+          </div>
+          <div class="pt-8">
+            <a href="#order" class="inline-flex items-center text-sm font-semibold text-indigo-400 group-hover:text-indigo-300">
+              Get Started 
+              <svg class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: App Development -->
+        <div class="glass-card glass-card-hover rounded-2xl p-8 flex flex-col justify-between group">
+          <div class="space-y-6">
+            <div class="w-14 h-14 rounded-2xl bg-indigo-950 border border-indigo-800/50 flex items-center justify-center text-indigo-400 group-hover:bg-indigo-600 group-hover:text-white transition-all duration-300">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-white">App Development</h3>
+            <p class="text-slate-400 font-light leading-relaxed">
+              Interactive, rich native and cross-platform mobile apps built to deliver seamless, engaging mobile experiences.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-300 pt-2">
+              <li class="flex items-center">
+                <svg class="w-4 h-4 mr-2 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                iOS & Android Native Apps
+              </li>
+              <li class="flex items-center">
+                <svg class="w-4 h-4 mr-2 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                Flutter & React Native
+              </li>
+              <li class="flex items-center">
+                <svg class="w-4 h-4 mr-2 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                Optimized UX/UI Designs
+              </li>
+            </ul>
+          </div>
+          <div class="pt-8">
+            <a href="#order" class="inline-flex items-center text-sm font-semibold text-indigo-400 group-hover:text-indigo-300">
+              Get Started 
+              <svg class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ORDER / INQUIRY SECTION ==================== -->
+  <section id="order" class="py-20 md:py-28 relative border-t border-slate-900 bg-slate-950/30">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12 space-y-4">
+        <h2 class="text-xs uppercase tracking-widest text-indigo-400 font-semibold">Start Your Project</h2>
+        <p class="text-3xl sm:text-4xl font-bold text-white">Inquire & Order Now</p>
+        <p class="text-gray-400 text-base font-light">
+          Tell us about your project requirements and budget. We will review and provide a custom proposal tailored to your goals.
+        </p>
+      </div>
+
+      <!-- Inquiry Form Container -->
+      <div class="glass-card rounded-3xl p-6 sm:p-10 border border-slate-800 shadow-2xl relative overflow-hidden">
+        
+        <form id="order-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-8">
+          <!-- Web3Forms Configuration -->
+          <input type="hidden" name="access_key" value="1fdafa79-3729-499c-882b-537641bde999">
+          <input type="hidden" name="subject" value="New Order Inquiry from Believer's Soft">
+          <input type="hidden" name="from_name" value="Believer's Soft Website">
+          
+          <!-- 1. Select Service Type (Interactive Cards) -->
+          <div class="space-y-3">
+            <label class="block text-sm font-medium text-slate-300">Select Service Type</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              
+              <!-- Card: Custom Software -->
+              <div type="button" data-service="Custom Software" class="service-select-card cursor-pointer border border-indigo-500 bg-indigo-950/40 rounded-xl p-4 flex items-center space-x-3 transition-all duration-300 hover:border-indigo-400">
+                <div class="w-10 h-10 rounded-lg bg-indigo-900/50 flex items-center justify-center text-indigo-300">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-semibold text-white">Software</h4>
+                  <p class="text-[10px] text-slate-400">Custom apps & APIs</p>
+                </div>
+              </div>
+
+              <!-- Card: Web Development -->
+              <div type="button" data-service="Web Development" class="service-select-card cursor-pointer border border-slate-800 bg-slate-900/50 rounded-xl p-4 flex items-center space-x-3 transition-all duration-300 hover:border-indigo-400">
+                <div class="w-10 h-10 rounded-lg bg-slate-800/50 flex items-center justify-center text-slate-300">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-semibold text-white">Website</h4>
+                  <p class="text-[10px] text-slate-400">SaaS & Landing pages</p>
+                </div>
+              </div>
+
+              <!-- Card: App Development -->
+              <div type="button" data-service="App Development" class="service-select-card cursor-pointer border border-slate-800 bg-slate-900/50 rounded-xl p-4 flex items-center space-x-3 transition-all duration-300 hover:border-indigo-400">
+                <div class="w-10 h-10 rounded-lg bg-slate-800/50 flex items-center justify-center text-slate-300">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                </div>
+                <div>
+                  <h4 class="text-sm font-semibold text-white">Mobile App</h4>
+                  <p class="text-[10px] text-slate-400">iOS & Android Apps</p>
+                </div>
+              </div>
+
+            </div>
+            <!-- Hidden input to store selected service value -->
+            <input type="hidden" id="selected-service" name="service" value="Custom Software">
+          </div>
+
+          <!-- 2. Budget Range Slider -->
+          <div class="space-y-3">
+            <div class="flex justify-between items-center">
+              <label for="budget-slider" class="text-sm font-medium text-slate-300">Estimated Budget Range</label>
+              <span id="budget-value" class="text-sm font-bold text-indigo-400 bg-indigo-950/60 border border-indigo-900/50 px-3 py-1 rounded-full">$5,000 - $10,000</span>
+            </div>
+            <input id="budget-slider" type="range" name="budget" min="0" max="5" value="2" class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer">
+            <div class="flex justify-between text-[10px] text-slate-500 px-1">
+              <span>$1K</span>
+              <span>$3K</span>
+              <span>$5K</span>
+              <span>$10K</span>
+              <span>$20K</span>
+              <span>$50K+</span>
+            </div>
+          </div>
+
+          <!-- 3. Contact Info (Grid) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="space-y-1.5">
+              <label for="order-name" class="block text-sm font-medium text-slate-300">Your Name</label>
+              <input type="text" id="order-name" name="name" required class="w-full px-4 py-3 bg-slate-900/70 border border-slate-800 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 rounded-xl text-white text-sm outline-none transition-all placeholder:text-slate-500" placeholder="John Doe">
+            </div>
+            <div class="space-y-1.5">
+              <label for="order-email" class="block text-sm font-medium text-slate-300">Your Email</label>
+              <input type="email" id="order-email" name="email" required class="w-full px-4 py-3 bg-slate-900/70 border border-slate-800 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 rounded-xl text-white text-sm outline-none transition-all placeholder:text-slate-500" placeholder="john@example.com">
+            </div>
+          </div>
+
+          <!-- 4. Project Requirements -->
+          <div class="space-y-1.5">
+            <label for="order-requirements" class="block text-sm font-medium text-slate-300">Project Requirements</label>
+            <textarea id="order-requirements" name="requirements" rows="4" required class="w-full px-4 py-3 bg-slate-900/70 border border-slate-800 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 rounded-xl text-white text-sm outline-none transition-all placeholder:text-slate-500 resize-none" placeholder="Describe what you want us to build, key features, target audience..."></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <div>
+            <button type="submit" class="w-full py-4 px-6 border border-transparent text-base font-semibold rounded-xl text-white bg-indigo-600 hover:bg-indigo-700 shadow-lg shadow-indigo-500/20 hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 flex justify-center items-center cursor-pointer">
+              Submit Order Inquiry
+            </button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT / LIVE MESSAGE SECTION ==================== -->
+  <section id="contact" class="py-20 md:py-28 relative border-t border-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-stretch">
+        
+        <!-- Left: Contact Details -->
+        <div class="lg:col-span-5 flex flex-col justify-between space-y-8">
+          <div class="space-y-6">
+            <h2 class="text-xs uppercase tracking-widest text-indigo-400 font-semibold">Get In Touch</h2>
+            <p class="text-3xl sm:text-4xl font-extrabold text-white">Let's Connect & Talk</p>
+            <p class="text-gray-400 text-lg font-light leading-relaxed">
+              Have a general inquiry, a partnership proposal, or just want to chat about your technology needs? Drop us a message. We'd love to hear from you.
+            </p>
+          </div>
+
+          <!-- Contact Details Cards -->
+          <div class="space-y-4">
+            
+            <!-- Email -->
+            <a href="mailto:mdrokibulislam7752@gmail.com" class="flex items-center space-x-4 p-4 rounded-xl bg-slate-900/40 border border-slate-900 hover:border-indigo-500/30 hover:bg-slate-900/60 transition-all duration-300 group">
+              <div class="w-12 h-12 rounded-lg bg-indigo-950 flex items-center justify-center text-indigo-400 group-hover:bg-indigo-600 group-hover:text-white transition-all duration-300">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Email Us</p>
+                <p class="text-sm font-semibold text-white">mdrokibulislam7752@gmail.com</p>
+              </div>
+            </a>
+
+            <!-- Phone -->
+            <a href="tel:01522117752" class="flex items-center space-x-4 p-4 rounded-xl bg-slate-900/40 border border-slate-900 hover:border-indigo-500/30 hover:bg-slate-900/60 transition-all duration-300 group">
+              <div class="w-12 h-12 rounded-lg bg-indigo-950 flex items-center justify-center text-indigo-400 group-hover:bg-indigo-600 group-hover:text-white transition-all duration-300">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Call Us</p>
+                <p class="text-sm font-semibold text-white">01522117752</p>
+              </div>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/8801522117752" target="_blank" class="flex items-center space-x-4 p-4 rounded-xl bg-slate-900/40 border border-slate-900 hover:border-emerald-500/30 hover:bg-slate-900/60 transition-all duration-300 group">
+              <div class="w-12 h-12 rounded-lg bg-emerald-950/50 flex items-center justify-center text-emerald-400 group-hover:bg-emerald-600 group-hover:text-white transition-all duration-300">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.178 1.448 4.743 1.449 5.485 0 9.948-4.463 9.952-9.953.002-2.661-1.033-5.164-2.914-7.046C16.54 1.722 14.04 .683 11.4 6.836l-.004 6.8c.026 5.488 4.487 9.951 9.94 9.951 1.636 0 3.19-.489 4.74-1.447l.34-.202 3.65.957-.97-3.56.22-.35c1.05-1.68 1.6-3.63 1.6-5.63 0-5.01-3.68-9.09-8.22-9.09h-.01c-4.54 0-8.23 4.08-8.23 9.09 0 2.01.55 3.96 1.6 5.64l.22.35-.97 3.56 3.65-.957z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">WhatsApp Us</p>
+                <p class="text-sm font-semibold text-white">01522117752</p>
+              </div>
+            </a>
+
+            <!-- Office -->
+            <div class="flex items-center space-x-4 p-4 rounded-xl bg-slate-900/40 border border-slate-900">
+              <div class="w-12 h-12 rounded-lg bg-indigo-950 flex items-center justify-center text-indigo-400">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Headquarters</p>
+                <p class="text-sm font-semibold text-white">Dhaka, Bangladesh</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Small map mockup with grid -->
+          <div class="h-32 rounded-xl bg-slate-900/30 border border-slate-900 overflow-hidden relative flex items-center justify-center">
+            <div class="absolute inset-0 bg-grid-pattern opacity-30"></div>
+            <div class="relative z-10 flex items-center space-x-2 text-xs text-slate-400">
+              <span class="flex h-3 w-3 relative">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-3 w-3 bg-indigo-500"></span>
+              </span>
+              <span>Located globally, operating worldwide.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Message Form -->
+        <div class="lg:col-span-7">
+          <div class="glass-card rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-2xl h-full flex flex-col justify-between">
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-6">
+              <!-- Web3Forms Configuration -->
+              <input type="hidden" name="access_key" value="1fdafa79-3729-499c-882b-537641bde999">
+              <input type="hidden" name="subject" value="New Contact Message from Believer's Soft">
+              <input type="hidden" name="from_name" value="Believer's Soft Website">
+              
+              <!-- Name & Email Grid -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="space-y-1.5">
+                  <label for="contact-name" class="block text-sm font-medium text-slate-300">Your Name</label>
+                  <input type="text" id="contact-name" name="name" required class="w-full px-4 py-3 bg-slate-900/70 border border-slate-800 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 rounded-xl text-white text-sm outline-none transition-all placeholder:text-slate-500" placeholder="Jane Doe">
+                </div>
+                <div class="space-y-1.5">
+                  <label for="contact-email" class="block text-sm font-medium text-slate-300">Your Email</label>
+                  <input type="email" id="contact-email" name="email" required class="w-full px-4 py-3 bg-slate-900/70 border border-slate-800 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 rounded-xl text-white text-sm outline-none transition-all placeholder:text-slate-500" placeholder="jane@example.com">
+                </div>
+              </div>
+
+              <!-- Subject -->
+              <div class="space-y-1.5">
+                <label for="contact-subject" class="block text-sm font-medium text-slate-300">Subject</label>
+                <input type="text" id="contact-subject" name="message_subject" required class="w-full px-4 py-3 bg-slate-900/70 border border-slate-800 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 rounded-xl text-white text-sm outline-none transition-all placeholder:text-slate-500" placeholder="How can we help you?">
+              </div>
+
+              <!-- Message -->
+              <div class="space-y-1.5">
+                <label for="contact-message" class="block text-sm font-medium text-slate-300">Message</label>
+                <textarea id="contact-message" name="message" rows="5" required class="w-full px-4 py-3 bg-slate-900/70 border border-slate-800 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 rounded-xl text-white text-sm outline-none transition-all placeholder:text-slate-500 resize-none" placeholder="Type your message here..."></textarea>
+              </div>
+
+              <!-- Submit Message Button -->
+              <div>
+                <button type="submit" class="w-full py-4 px-6 border border-transparent text-sm font-semibold rounded-xl text-white bg-slate-900 border-slate-800 hover:bg-slate-800 hover:text-white hover:border-slate-700 hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 flex justify-center items-center cursor-pointer">
+                  Send Message
+                  <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                  </svg>
+                </button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-[#020617] border-t border-slate-900 pt-16 pb-8 text-slate-400 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      
+      <!-- Footer Top Content -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+        
+        <!-- Brand / About -->
+        <div class="md:col-span-4 space-y-4">
+          <div class="flex items-center space-x-3">
+            <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center">
+              <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+              </svg>
+            </div>
+            <span class="text-xl font-bold text-white">Believer's Soft</span>
+          </div>
+          <p class="text-sm font-light leading-relaxed max-w-sm">
+            We are dedicated to designing, building, and scaling software solutions that empower businesses to thrive in the modern digital age.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="md:col-span-2 space-y-4">
+          <h4 class="text-sm font-semibold text-white uppercase tracking-wider">Company</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-indigo-400 transition-colors">About Us</a></li>
+            <li><a href="#services" class="hover:text-indigo-400 transition-colors">Services</a></li>
+            <li><a href="#" class="hover:text-indigo-400 transition-colors">Careers</a></li>
+            <li><a href="#" class="hover:text-indigo-400 transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="md:col-span-3 space-y-4">
+          <h4 class="text-sm font-semibold text-white uppercase tracking-wider">Solutions</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#services" class="hover:text-indigo-400 transition-colors">Custom Software</a></li>
+            <li><a href="#services" class="hover:text-indigo-400 transition-colors">Web Development</a></li>
+            <li><a href="#services" class="hover:text-indigo-400 transition-colors">Mobile App Development</a></li>
+            <li><a href="#services" class="hover:text-indigo-400 transition-colors">Cloud Consulting</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="md:col-span-3 space-y-4">
+          <h4 class="text-sm font-semibold text-white uppercase tracking-wider">Stay Updated</h4>
+          <p class="text-xs font-light">Subscribe to our newsletter for technical insights and updates.</p>
+          <div class="flex">
+            <input type="email" class="w-full px-3 py-2 bg-slate-900 border border-slate-800 rounded-l-lg text-xs outline-none text-white focus:border-indigo-500" placeholder="Enter your email">
+            <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 rounded-r-lg text-xs font-semibold cursor-pointer">Join</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Divider -->
+      <div class="border-t border-slate-900 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs font-light">&copy; 2026 Believer's Soft. All rights reserved.</p>
+        
+        <!-- Social Links -->
+        <div class="flex space-x-6">
+          <!-- Twitter / X -->
+          <a href="#" class="text-slate-400 hover:text-white transition-colors" aria-label="Twitter">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <!-- LinkedIn -->
+          <a href="#" class="text-slate-400 hover:text-white transition-colors" aria-label="LinkedIn">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <!-- GitHub -->
+          <a href="#" class="text-slate-400 hover:text-white transition-colors" aria-label="GitHub">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==================== REUSABLE MODAL (SUCCESS) ==================== -->
+  <div id="success-modal" class="hidden fixed inset-0 z-50 items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md">
+    <div class="relative w-full max-w-lg p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 shadow-2xl scale-95 transition-transform duration-300 animate-float" onclick="event.stopPropagation()">
+      
+      <!-- Close Button -->
+      <button id="modal-close-btn" class="absolute top-4 right-4 text-slate-400 hover:text-white focus:outline-none p-1 rounded-lg bg-slate-800/50 border border-slate-800">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <!-- Modal Content -->
+      <div class="text-center space-y-4">
+        <div class="mx-auto w-12 h-12 rounded-full bg-emerald-950/80 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+          </svg>
+        </div>
+        
+        <h3 id="modal-title" class="text-xl font-bold text-white">Inquiry Received!</h3>
+        
+        <div id="modal-body" class="text-sm text-slate-300">
+          <!-- Dynamically filled by JS -->
+        </div>
+
+        <div class="pt-2">
+          <button onclick="document.getElementById('success-modal').classList.add('hidden'); document.body.style.overflow = '';" class="px-6 py-2.5 w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-xl text-sm transition-all duration-300 cursor-pointer">
+            Acknowledge & Close
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Smooth Scrolling Anchor and Script References -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
